@@ -20,6 +20,7 @@ add_executable(compressor_app
     cpp/StatCalculator.cpp
     cpp/TempSensor.cpp
     cpp/VibrationSensor.cpp
+    cpp/config_loader.cpp
 )
 
 # 附加头文件目录，对应 include
