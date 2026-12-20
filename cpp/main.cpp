@@ -1,13 +1,13 @@
 ﻿#include <iostream>
 #include <vector>
-#include "monitor/Monitor.h"
+#include "Monitor.h"
 #include "ConsoleNotifier.h"
-#include "operator/Operator.h"
-#include "sensors/TempSensor.h"
-#include "sensors/PressureSensor.h"
-#include "sensors/FlowSensor.h"
-#include "sensors/VibrationSensor.h"
-#include "sensors/DewPointSensor.h"
+#include "Operator.h"
+#include "TempSensor.h"
+#include "PressureSensor.h"
+#include "FlowSensor.h"
+#include "VibrationSensor.h"
+#include "DewPointSensor.h"
 
 int main()
 {
