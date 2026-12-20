@@ -8,7 +8,7 @@
 #include "FlowSensor.h"
 #include "VibrationSensor.h"
 #include "DewPointSensor.h"
-
+#include "config_loader.h"
 int main()
 {
     // Создаём монитор и наблюдателя
@@ -38,6 +38,14 @@ int main()
     for (auto* s : sensors) delete s;
     delete monitor;
     delete notifier;
+    auto sensorList = loadSensorConfig("config/sensor_config.txt");
+
+    for (auto s : sensorList)
+    {
+        monitor.addSensor(s);
+    }
+
+    // 后续监控逻辑
 
     return 0;
 }
