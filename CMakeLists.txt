@@ -1,8 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
-project(compressor_monitor LANGUAGES CXX)
-
+project(compressor_app)
 set(CMAKE_CXX_STANDARD 17)
-set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 # исходные файлы: модуль датчиков + точка входа main
 add_executable(compressor_app
@@ -24,7 +22,7 @@ add_executable(compressor_app
 
 
 
-    src/caozuoyuan/caozuoyuan.coo
+    src/caozuoyuan/caozuoyuan.cpp
     src/caozuoyuan/caozuoyuan.h
     src/caozuoyuan/DataProvider.cpp
     src/caozuoyuan/DataProvider.h
@@ -42,9 +40,8 @@ add_executable(compressor_app
 
 
 
-
-     src/Obsever/Obsever.cpp
-     sec/Obsever/Obsever.h
+     src/Obersever/Observer.cpp
+     src/Obersever/Obsever.h
      
 
 
@@ -57,6 +54,6 @@ add_executable(compressor_app
        src/subscribers/ConsoleNotifier.h
     
 
-        src/sensorsconfig.txt
+        src/sensors_config.txt
 
 )
